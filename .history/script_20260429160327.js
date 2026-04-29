@@ -1,0 +1,3 @@
+gsap timeline({scrollTrigger:{
+    
+}})

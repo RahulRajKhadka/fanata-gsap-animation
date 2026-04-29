@@ -1,0 +1,247 @@
+@font-face {
+  font-family: 'Product Sans';
+  src: url('./fonts/product-sans/Product Sans Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Product Sans';
+  src: url('./fonts/product-sans/Product Sans Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Product Sans';
+  src: url('./fonts/product-sans/Product Sans Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Product Sans';
+  src: url('./fonts/product-sans/Product Sans Bold Italic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Product Sans", sans-serif;
+}
+
+#main{
+    width:100%;
+
+    height:100vh;
+    
+}
+
+nav{
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height:10vh;
+    padding: 0vw 10vw;
+    z-index: 99;
+
+}
+nav a,i {
+    text-decoration: none;
+    font-size: 1.3vw;
+    color:#fff;
+    
+
+}
+
+.center-nav{
+    display: flex;
+    gap: 1vw;
+}
+/* ===== SECTION ONE ===== */
+.one {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    
+    background: linear-gradient(135deg, #ffb347, #ff7a00, #ff3c00);
+}
+
+.one h1 {
+    font-size: 20vw;
+    color: aliceblue;
+    z-index: 0;
+    user-select: none;
+}
+
+#fanta {
+    position: absolute;
+    width: 25vw;
+    top: 50%;
+    left: 50%;
+    transition: all cubic-bezier(0.19,1,0.22,1) 1s;
+    z-index: 4;
+}
+
+#orange-cut {
+    position: absolute;
+    width: 20vw;
+    top: 10vh;
+    left: 32vw;
+    z-index: 1;
+     transition: all cubic-bezier(0.19,1,0.22,1) 1s;
+}
+
+#orange {
+    position: absolute;
+    width: 16vw;
+    top: 55vh;
+    right: 34vw;
+    z-index: 3;
+     transition: all cubic-bezier(0.19,1,0.22,1) 1s;
+}
+
+#leaf {
+    position: absolute;
+    width: 20vw;
+    top: 22vh;
+    left: 10vw;
+}
+
+#leaf2 {
+    position: absolute;
+    width: 20vw;
+    top: 55vh;
+    left: 75vw;
+    transform: rotate(180deg);
+     transition: all cubic-bezier(0.19,1,0.22,1) 1s;
+}
+
+#coconut-leaf {
+    position: absolute;
+    width: 20vw;
+    top: 0;
+    right: 0;
+}
+
+/* ===== SECTION TWO ===== */
+.two {
+    width: 100%;
+    height: 100vh;
+    background: #301d1d;
+    display: flex;
+    
+}
+
+.lft-two,
+.rght-two {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    width: 50%;
+    height: 100%;
+    padding: 0 3vw;
+}
+
+.lft-two svg {
+    width: 90%;
+    transform: rotate(80deg);
+    margin-top: 30%;
+}
+
+.rght-two h1 {
+    color: #fff;
+    font-size: 5vw;
+}
+
+.rght-two p {
+    color: #fff;
+    font-size: 1.5vw;
+    width: 90%;
+    line-height: 1.6;
+}
+
+/* ===== SECTION THREE ===== */
+.three {
+    position: relative;
+    display: flex;
+    gap: 4vw;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(135deg, #ffb347, #ff7a00, #ff3c00);
+}
+
+.card {
+    position: relative; /* 👈 key fix — card images anchor to card */
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+    align-items: center;
+    justify-content: flex-end; /* push text to bottom */
+    padding-bottom: 4vh;
+    width: 25vw;
+    height: 70vh;
+    background-color: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card:nth-child(1) {
+    background-color: rgb(228, 108, 108);
+}
+
+.card h1 {
+    font-size: 2vw;
+}
+
+.card button {
+    font-size: 1vw;
+    padding: 1vw 2vw;
+    border: none;
+    border-radius: 50px;
+    background-color: orange;
+    color: #fff;
+    cursor: pointer;
+}
+
+
+.lemon {
+    position: absolute;
+    width: 60%;
+    top: -5%;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: all cubic-bezier(0.19,0.5);
+}
+
+#cocacola {
+    position: absolute;
+    width: 90%;
+    top: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#pepsi {
+    position: absolute;
+    width: 70%;
+    top: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+}
