@@ -1,0 +1,226 @@
+@font-face {
+  font-family: 'Product Sans';
+  src: url('./fonts/product-sans/Product Sans Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Product Sans';
+  src: url('./fonts/product-sans/Product Sans Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Product Sans';
+  src: url('./fonts/product-sans/Product Sans Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Product Sans';
+  src: url('./fonts/product-sans/Product Sans Bold Italic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Product Sans", sans-serif;
+}
+
+#main{
+    width:100%;
+
+    height:100vh;
+    
+}
+
+nav{
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height:10vh;
+    padding: 0vw 10vw;
+    z-index: 99;
+
+}
+nav a,i {
+    text-decoration: none;
+    font-size: 1.3vw;
+    color:#fff;
+    
+
+}
+
+.center-nav{
+    display: flex;
+    gap: 1vw;
+}
+
+.one {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    position: relative; 
+    background: linear-gradient(135deg, #ffb347, #ff7a00, #ff3c00);
+}
+   
+
+
+#fanta {
+    position: absolute;
+    width: 25vw;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* true center */
+    z-index: 2;
+}
+
+#orange-cut {
+    position: absolute;
+    width: 20vw;
+    top: 10%;
+    left: 32%;
+    z-index: 1;
+}
+
+#orange {
+    position: absolute;
+    width: 16vw;
+    top: 55%;
+    right: 34%;
+    z-index: 3;
+}
+.one h1{
+    font-size: 20vw;
+    font-family:Product Sans B ;
+    color:aliceblue;
+}
+
+
+.two {
+    width: 100%;
+    height: 100vh;
+    background: #301d1d;
+
+    display: flex;
+
+}
+
+#leaf{
+    position: absolute;
+    top:22%;
+    left:10%;
+    /* transform: rotate(90deg); */
+    width:20%;
+}
+
+#leaf2{
+    position: absolute;
+    top:55%;
+    left:75%;
+     transform: rotate(180deg); 
+    width:20%;
+}
+
+
+#coconut-leaf{
+    width: 20vw;
+    position: absolute;
+    top:0%;
+    right: 0%;
+}
+
+.lft-two,.rght-two {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    width:50%;
+    height: 100%;
+  
+}
+
+
+.lft-two svg {
+    margin-top:30%;
+    transform: rotate(80deg);
+    width: 90%;
+}
+.rght-two h1{
+    color: #fff;
+    font-size: 5vw;
+}
+
+.rght-two p{
+    color: #fff;
+    font-size: 2vw;
+    width: 90%;
+}
+
+.three {
+    position: relative;
+
+display: flex;
+gap:4vw;
+justify-content: center;
+align-items: center;
+
+    width: 100%;
+    height:100vh ;
+     background: linear-gradient(135deg, #ffb347, #ff7a00, #ff3c00);
+}
+
+.card{
+    display:flex;
+    flex-direction: column;
+    gap:1vh;
+    align-items: center;
+    justify-content: center;
+
+    width: 25vw;
+    height: 50vh;
+    background-color: #ffff;
+border-radius: 20px;
+}
+.card h1 {
+    font-size: 3vw;
+    margin-top: 35vh;
+}
+
+.card button {
+    font-size:1vw ;
+    padding: 1vw 2vw;
+    border:none;
+    border-radius: 50px;
+    background-color: orange;
+    font: #fff;
+}
+
+#cocacola {
+
+    top:
+
+    width: 40%;
+    position: absolute;
+
+
+}
+#pepsi{
+    top:25%;
+    position: absolute;
+    width: 30%;
+}

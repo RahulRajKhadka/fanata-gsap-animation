@@ -1,0 +1,70 @@
+
+@font-face {
+  font-family: 'Product Sans';
+  src: url('./fonts/product-sans/Product\ Sans\ Regular.ttf') format('truetype');
+  font-weight: normal;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Product Sans", sans-serif;
+}
+
+#main{
+    width:100%;
+
+    height:100vh;
+    
+}
+
+nav{
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height:10vh;
+    padding: 0vw 10vw;
+
+}
+nav a,i {
+    text-decoration: none;
+    font-size: 1.3vw;
+    color:#fff;
+    
+
+}
+
+.center-nav{
+    display: flex;
+    gap: 1vw;
+}
+
+.one{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+ background: linear-gradient(
+  135deg,
+  #ffb347,
+  #ff7a00,
+  #ff3c00
+); 
+
+   
+}
+
+#fanta{
+    width:50vh;
+}
+
+#orange-cut{
+    width: 40vh;
+    top:10
+    position: absolute;
+}
